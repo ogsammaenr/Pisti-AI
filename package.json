@@ -1,0 +1,31 @@
+{
+  "name": "pisti-ai",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 5173",
+    "test": "vitest run",
+    "tune:cmaes": "vite-node scripts/cmaes-tune.ts",
+    "apply:cuda-weights": "vite-node scripts/apply-cuda-weights.ts",
+    "train:mlp": "vite-node scripts/train-mlp.ts",
+    "apply:mlp-weights": "vite-node scripts/apply-mlp-weights.ts",
+    "train:dmc": "vite-node scripts/train-dmc.ts",
+    "apply:dmc-weights": "vite-node scripts/apply-dmc-weights.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}

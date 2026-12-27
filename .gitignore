@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Build outputs & TypeScript cache
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python / CUDA trainer artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+cuda-trainer/*.json
+
+# Native C++ trainer compiled binaries & generated training outputs
+native-trainer/pisti_opencl_cmaes
+native-trainer/pisti_mlp_train
+native-trainer/pisti_dmc_train
+native-trainer/pisti_dmc_opencl
+native-trainer/*.exe
+native-trainer/*.o
+native-trainer/*.out
+native-trainer/*.json
+
+# TypeScript trainer generated output artifacts
+scripts/cmaes-result.json
+scripts/mlp-weights.json
+scripts/dmc-weights*.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
